@@ -215,10 +215,10 @@ Explore my other work involving web development, database systems, analytics, ha
 | Organization | Position | Period |
 |---|---|---|
 | Hydro One | New Graduate - Business / Finance | March 2027 - Present |
-| York University | Database Administrator & Developer | May 2026 – Aug 2026 |
-| Hydro One | OT Transmissions Application Intern | May 2024 – Aug 2025 |
-| WalkWithWeb | Web Developer & Research Assistant | May 2023 – May 2024 |
-| Opal LLC | Marketing & Software Development Intern | Jun 2022 – Jan 2023 |
+| York University | Database Analyst & Developer  | May 2026 – Aug 2026 |
+| Hydro One | Application Developer & Automation Analyst  | May 2024 – Aug 2025 |
+| WalkWithWeb | Frontend Developer   | May 2023 – May 2024 |
+| Opal LLC | Software Engineer     | Jun 2022 – Jan 2023 |
 
 ---
 
