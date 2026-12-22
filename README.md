@@ -229,14 +229,22 @@ Honours Bachelor of Science (BSc), Computer Science with First Class Standing!
 
 **Graduated: October 2026**
 
-Relevant Coursework:
-- Advanced Data Structures & Algorithms
-- Software Design & Object-Oriented Programming
-- Database Management Systems
+**Relevant Coursework:**
+--------------------------------------------------
+**Software Engineering**
+- Software Design
+- Advanced Object-Oriented Programming
 - Operating Systems
-- Data Mining & Information Networks
+
+**Algorithms & Computer Science**
+- Advanced Data Structures
+- Design and Analysis of Algorithms
+
+**Data Science & Artificial Intelligence**
+- Database Management Systems
+- Data Mining
+- Information Networks
 - Computer Vision
-- Algorithm Design & Analysis
 
 ---
 
