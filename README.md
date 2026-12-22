@@ -210,10 +210,11 @@ Explore my other work involving web development, database systems, analytics, ha
 
 ---
 
-## Professional Experience During My Undergraduate Studies 
+## Professional Experience
 
 | Organization | Position | Period |
 |---|---|---|
+| Hydro One | New Graduate - Business / Finance | March 2027 - Present |
 | York University | Database Administrator & Developer | May 2026 – Aug 2026 |
 | Hydro One | OT Transmissions Application Intern | May 2024 – Aug 2025 |
 | WalkWithWeb | Web Developer & Research Assistant | May 2023 – May 2024 |
